@@ -1,0 +1,8 @@
+{
+  "pass_rate": { "direction": "higher_better", "green": 0.95, "amber": 0.90 },
+  "flaky_rate": { "direction": "lower_better", "green": 0.02, "amber": 0.05 },
+  "defect_escape_rate": { "direction": "lower_better", "green": 0.10, "amber": 0.20 },
+  "mttr_days": { "direction": "lower_better", "green": 3, "amber": 7 },
+  "change_failure_rate": { "direction": "lower_better", "green": 0.15, "amber": 0.30 },
+  "deploy_frequency": { "direction": "higher_better", "green": 3, "amber": 1 }
+}
